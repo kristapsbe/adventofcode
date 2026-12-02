@@ -3,7 +3,7 @@ https://adventofcode.com
 
 | Year | Solved | Languages |
 | --- | --- | --- |
-| [2026](2026/README.md) | 1/12 | [Julia](https://julialang.org/) |
+| [2026](2026/README.md) | 2/12 | [Julia](https://julialang.org/) |
 | [2025](2025/README.md) | 10/12 | [Python 3](https://www.python.org/) |
 | [2024](2024/README.md) | 25/25 | [Python 3](https://www.python.org/), [Clojure](https://clojure.org/) |
 | [2023](2023/README.md) | 17/25 | [Python 3](https://www.python.org/), [Julia](https://julialang.org/) |
@@ -19,7 +19,7 @@ https://adventofcode.com
 | Day | [2015](2015/README.md) | [2016](2016/README.md) | [2017](2017/README.md) | [2018](2018/README.md) | [2019](2019/README.md) | [2020](2020/README.md) | [2021](2021/README.md) | [2022](2022/README.md) | [2023](2023/README.md) | [2024](2024/README.md) | [2025](2025/README.md) | [2026](2026/README.md) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 1 | [:heavy_check_mark:](2015/01) | [:heavy_check_mark:](2016/01) | [:heavy_check_mark:](2017/01) | [:heavy_check_mark:](2018/01) | [:heavy_check_mark:](2019/01) | [:heavy_check_mark:](2020/01) | [:heavy_check_mark:](2021/01) | [:heavy_check_mark:](2022/01) | [:heavy_check_mark:](2023/01) | [:heavy_check_mark:](2024/01) | [:heavy_check_mark:](2025/01) | [:heavy_check_mark:](2026/01) |
-| 2 | [:heavy_check_mark:](2015/02) | [:heavy_check_mark:](2016/02) | [:heavy_check_mark:](2017/02) | [:heavy_check_mark:](2018/02) | [:heavy_check_mark:](2019/02) | [:heavy_check_mark:](2020/02) | [:heavy_check_mark:](2021/02) | [:heavy_check_mark:](2022/02) | [:heavy_check_mark:](2023/02) | [:heavy_check_mark:](2024/02) | [:heavy_check_mark:](2025/02) | |
+| 2 | [:heavy_check_mark:](2015/02) | [:heavy_check_mark:](2016/02) | [:heavy_check_mark:](2017/02) | [:heavy_check_mark:](2018/02) | [:heavy_check_mark:](2019/02) | [:heavy_check_mark:](2020/02) | [:heavy_check_mark:](2021/02) | [:heavy_check_mark:](2022/02) | [:heavy_check_mark:](2023/02) | [:heavy_check_mark:](2024/02) | [:heavy_check_mark:](2025/02) | [:heavy_check_mark:](2026/02) |
 | 3 | [:heavy_check_mark:](2015/03) | [:heavy_check_mark:](2016/03) | | | | | | | [:heavy_check_mark:](2023/03) | [:heavy_check_mark:](2024/03) | [:heavy_check_mark:](2025/03) | |
 | 4 | [:heavy_check_mark:](2015/04) | | | | | | | | [:heavy_check_mark:](2023/04) | [:heavy_check_mark:](2024/04) | [:heavy_check_mark:](2025/04) | |
 | 5 | [:heavy_check_mark:](2015/05) | | [:heavy_check_mark:](2017/05) | [:heavy_check_mark:](2018/05) | | [:heavy_check_mark:](2020/05) | | | [:heavy_check_mark:](2023/05) | [:heavy_check_mark:](2024/05) | [:heavy_check_mark:](2025/05) | |

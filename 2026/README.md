@@ -4,7 +4,7 @@ https://adventofcode.com/2026
 | Day | [Julia](https://julialang.org/) |
 | --- | ----------- |
 | [1](https://adventofcode.com/2026/day/1) | [:heavy_check_mark:](01/main.jl) |
-| [2](https://adventofcode.com/2026/day/2) | |
+| [2](https://adventofcode.com/2026/day/2) | [:heavy_check_mark:](02/main.jl) |
 | [3](https://adventofcode.com/2026/day/3) | |
 | [4](https://adventofcode.com/2026/day/4) | |
 | [5](https://adventofcode.com/2026/day/5) | |
