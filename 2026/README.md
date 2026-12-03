@@ -5,7 +5,7 @@ https://adventofcode.com/2026
 | --- | ----------- |
 | [1](https://adventofcode.com/2026/day/1) | [:heavy_check_mark:](01/main.jl) |
 | [2](https://adventofcode.com/2026/day/2) | [:heavy_check_mark:](02/main.jl) |
-| [3](https://adventofcode.com/2026/day/3) | |
+| [3](https://adventofcode.com/2026/day/3) | [:construction:](03/main.jl) |
 | [4](https://adventofcode.com/2026/day/4) | |
 | [5](https://adventofcode.com/2026/day/5) | |
 | [6](https://adventofcode.com/2026/day/6) | |
