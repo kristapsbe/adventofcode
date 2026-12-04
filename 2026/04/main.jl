@@ -26,3 +26,23 @@ for b in barcodes
 end
 
 println(pt1)
+
+pt2 = 0
+
+b = join(barcodes)
+for i in 1:length(b)
+    is_valid = true
+    for j in 1:i
+        rep = unique(b[j:i:end])
+        is_valid = length(rep) == 1 || (length(rep) == 2) && '?' in rep
+        if !is_valid
+            break
+        end
+    end
+    if is_valid
+        global pt2 += i
+        break
+    end
+end
+
+println(pt2)
