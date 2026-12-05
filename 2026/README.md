@@ -7,7 +7,7 @@ https://adventofcode.com/2026
 | [2](https://adventofcode.com/2026/day/2) | [:heavy_check_mark:](02/main.jl) |
 | [3](https://adventofcode.com/2026/day/3) | [:heavy_check_mark:](03/main.jl) |
 | [4](https://adventofcode.com/2026/day/4) | [:heavy_check_mark:](04/main.jl) |
-| [5](https://adventofcode.com/2026/day/5) | |
+| [5](https://adventofcode.com/2026/day/5) | [:heavy_check_mark:](05/main.jl) |
 | [6](https://adventofcode.com/2026/day/6) | |
 | [7](https://adventofcode.com/2026/day/7) | |
 | [8](https://adventofcode.com/2026/day/8) | |

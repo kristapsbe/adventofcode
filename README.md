@@ -3,7 +3,7 @@ https://adventofcode.com
 
 | Year | Solved | Languages |
 | --- | --- | --- |
-| [2026](2026/README.md) | 4/12 | [Julia](https://julialang.org/) |
+| [2026](2026/README.md) | 5/12 | [Julia](https://julialang.org/) |
 | [2025](2025/README.md) | 10/12 | [Python 3](https://www.python.org/) |
 | [2024](2024/README.md) | 25/25 | [Python 3](https://www.python.org/), [Clojure](https://clojure.org/) |
 | [2023](2023/README.md) | 17/25 | [Python 3](https://www.python.org/), [Julia](https://julialang.org/) |
@@ -22,7 +22,7 @@ https://adventofcode.com
 | 2 | [:heavy_check_mark:](2015/02) | [:heavy_check_mark:](2016/02) | [:heavy_check_mark:](2017/02) | [:heavy_check_mark:](2018/02) | [:heavy_check_mark:](2019/02) | [:heavy_check_mark:](2020/02) | [:heavy_check_mark:](2021/02) | [:heavy_check_mark:](2022/02) | [:heavy_check_mark:](2023/02) | [:heavy_check_mark:](2024/02) | [:heavy_check_mark:](2025/02) | [:heavy_check_mark:](2026/02) |
 | 3 | [:heavy_check_mark:](2015/03) | [:heavy_check_mark:](2016/03) | | | | | | | [:heavy_check_mark:](2023/03) | [:heavy_check_mark:](2024/03) | [:heavy_check_mark:](2025/03) | [:heavy_check_mark:](2026/03) |
 | 4 | [:heavy_check_mark:](2015/04) | | | | | | | | [:heavy_check_mark:](2023/04) | [:heavy_check_mark:](2024/04) | [:heavy_check_mark:](2025/04) | [:heavy_check_mark:](2026/04) |
-| 5 | [:heavy_check_mark:](2015/05) | | [:heavy_check_mark:](2017/05) | [:heavy_check_mark:](2018/05) | | [:heavy_check_mark:](2020/05) | | | [:heavy_check_mark:](2023/05) | [:heavy_check_mark:](2024/05) | [:heavy_check_mark:](2025/05) | |
+| 5 | [:heavy_check_mark:](2015/05) | | [:heavy_check_mark:](2017/05) | [:heavy_check_mark:](2018/05) | | [:heavy_check_mark:](2020/05) | | | [:heavy_check_mark:](2023/05) | [:heavy_check_mark:](2024/05) | [:heavy_check_mark:](2025/05) | [:heavy_check_mark:](2026/05) |
 | 6 | | | | | | | | | [:heavy_check_mark:](2023/06) | [:heavy_check_mark:](2024/06) | [:heavy_check_mark:](2025/06) | |
 | 7 | | | | | | | | [:heavy_check_mark:](2022/07) | [:heavy_check_mark:](2023/07) | [:heavy_check_mark:](2024/07) | [:heavy_check_mark:](2025/07) | |
 | 8 | | | | | [:heavy_check_mark:](2019/08) | | | | [:heavy_check_mark:](2023/08) | [:heavy_check_mark:](2024/08) | [:heavy_check_mark:](2025/08) | |
