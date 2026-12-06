@@ -79,6 +79,8 @@ end
 #
 # 1 to 2 should be (-18, 29)
 # 1 to 3 should be (9, 5)
+# solved it by hand
+# TODO: implement a general solution at some point
 println(p2_nodes["2"][2]-p2_nodes["1"][2], " | ", p2_nodes["1"][1]-p2_nodes["2"][1])
 println(p2_nodes["3"][2]-p2_nodes["1"][2], " | ", p2_nodes["1"][1]-p2_nodes["3"][1])
 println(47+(p2_nodes["2026"][2]-p2_nodes["1"][2]), " | ", 30+(p2_nodes["1"][1]-p2_nodes["2026"][1]))
