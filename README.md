@@ -24,7 +24,7 @@ https://adventofcode.com
 | 4 | [:heavy_check_mark:](2015/04) | | | | | | | | [:heavy_check_mark:](2023/04) | [:heavy_check_mark:](2024/04) | [:heavy_check_mark:](2025/04) | [:heavy_check_mark:](2026/04) |
 | 5 | [:heavy_check_mark:](2015/05) | | [:heavy_check_mark:](2017/05) | [:heavy_check_mark:](2018/05) | | [:heavy_check_mark:](2020/05) | | | [:heavy_check_mark:](2023/05) | [:heavy_check_mark:](2024/05) | [:heavy_check_mark:](2025/05) | [:heavy_check_mark:](2026/05) |
 | 6 | | | | | | | | | [:heavy_check_mark:](2023/06) | [:heavy_check_mark:](2024/06) | [:heavy_check_mark:](2025/06) | [:heavy_check_mark:](2026/06) |
-| 7 | | | | | | | | [:heavy_check_mark:](2022/07) | [:heavy_check_mark:](2023/07) | [:heavy_check_mark:](2024/07) | [:heavy_check_mark:](2025/07) | |
+| 7 | | | | | | | | [:heavy_check_mark:](2022/07) | [:heavy_check_mark:](2023/07) | [:heavy_check_mark:](2024/07) | [:heavy_check_mark:](2025/07) | [:construction:](2026/07) |
 | 8 | | | | | [:heavy_check_mark:](2019/08) | | | | [:heavy_check_mark:](2023/08) | [:heavy_check_mark:](2024/08) | [:heavy_check_mark:](2025/08) | |
 | 9 | | | | | | | | | [:heavy_check_mark:](2023/09) | [:heavy_check_mark:](2024/09) | [:heavy_check_mark:](2025/09) | |
 | 10 | | | | | | | | | [:heavy_check_mark:](2023/10) | [:heavy_check_mark:](2024/10) | [:construction:](2025/10) | |
