@@ -110,6 +110,8 @@ end
 
 find_location("SHOVEL", Set{String}())
 println(memo["SHOVEL"])
-# TODO: reddit suggests this has to be a z3 thing, gonna deal with it later
+# TODO: looks like this has to be solved as a system of euqations
+# (+ it potentially requires characteristics to be transferred via parallel lines)
+# deal with this later
 # find_location("X", Set{String}())
 # println(memo["X"])
