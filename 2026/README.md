@@ -13,7 +13,7 @@ https://adventofcode.com/2026
 | [8](https://adventofcode.com/2026/day/8) | [:construction:](08/main.jl) |
 | [9](https://adventofcode.com/2026/day/9) | [:construction:](09/main.jl) |
 | [10](https://adventofcode.com/2026/day/10) | [:construction:](10/main.jl) |
-| [11](https://adventofcode.com/2026/day/11) | |
+| [11](https://adventofcode.com/2026/day/11) | [:construction:](11/main.jl) |
 | [12](https://adventofcode.com/2026/day/12) | |
 
 :construction: - work in progress
